@@ -56,9 +56,9 @@
 </p>
 
 <!-- YEAR_PROGRESS starts -->
-⏳ Year progress { ██████████████████████████████ } 100.08 %
+⏳ Year progress { ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ } 0.15 %
 
-⏰ Updated on 2027/1/1 07:03:31
+⏰ Updated on 2027/1/1 13:00:51
 <!-- YEAR_PROGRESS ends -->
 
 ---
